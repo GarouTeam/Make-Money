@@ -1,0 +1,1 @@
+.venv\Scripts\activate && pip install pyinstaller && pyinstaller main.py --onefile --name "Make Money V0.1" --noconsole -i "assets/logo.ico" && rmdir /s /q folder_name "build"
